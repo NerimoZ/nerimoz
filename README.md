@@ -52,3 +52,18 @@ My [proposed proof of the Leroux–Rademacher conjecture](https://github.com/Ner
 </td>
 </tr>
 </table>
+
+### Software
+
+<table>
+<tr>
+<td align="center" width="33%">
+<a href="https://github.com/NerimoZ/sketio-viewer"><picture><source media="(max-width: 650px)" srcset="./software/sketio-small.svg"><img src="./software/sketio.svg" width="100%" alt="Sketio Viewer’s squirrel holding a document"></picture></a>
+</td>
+<td width="67%">
+<strong>Sketio Viewer</strong><br>
+A native Markdown and plain text editor for Windows. Edit one line of Markdown while the rest stays formatted.<br>
+<a href="https://github.com/NerimoZ/sketio-viewer">GitHub</a>&emsp;<a href="https://github.com/NerimoZ/sketio-viewer/releases/latest">Download</a>
+</td>
+</tr>
+</table>

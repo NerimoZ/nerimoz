@@ -1,1 +1,32 @@
-<img src="./42musume.jpg" width="16%" alt=""><img src="./walk.gif" width="84%" alt="A pixel cat walking along my GitHub contribution calendar">
+<img src="./42musume.jpg" width="17%" alt=""><img src="./walk.gif" width="83%" alt="A pixel cat bouncing a ball into rows of blue bricks">
+
+I'm **nayun**. I research discrete geometry and AI, check proofs in Lean 4, and build [native apps in Rust](https://github.com/NerimoZ/sketio-viewer).
+
+My [proposed proof of the Leroux–Rademacher conjecture](https://github.com/NerimoZ/generally-neighborly-embeddings) fits on two pages. I also proved [upper bounds for Borsuk’s problem](https://github.com/NerimoZ/borsuk-two-contacts) in dimensions 5 through 8.
+
+<p>
+  <img src="https://skillicons.dev/icons?i=py" width="30" height="30" alt="Python" title="Python">
+  <img src="https://skillicons.dev/icons?i=pytorch" width="30" height="30" alt="PyTorch" title="PyTorch">
+  <img src="https://skillicons.dev/icons?i=tensorflow" width="30" height="30" alt="TensorFlow" title="TensorFlow">
+  <img src="https://cdn.simpleicons.org/huggingface" width="30" height="30" alt="Hugging Face" title="Hugging Face">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="30" height="30" alt="NumPy" title="NumPy">
+  <img src="https://skillicons.dev/icons?i=rust" width="30" height="30" alt="Rust" title="Rust">
+  <img src="https://skillicons.dev/icons?i=c" width="30" height="30" alt="C" title="C">
+  <img src="https://skillicons.dev/icons?i=cpp" width="30" height="30" alt="C++" title="C++">
+  <img src="https://skillicons.dev/icons?i=cs" width="30" height="30" alt="C#" title="C#">
+  <img src="https://skillicons.dev/icons?i=go" width="30" height="30" alt="Go" title="Go">
+  <img src="https://skillicons.dev/icons?i=ts" width="30" height="30" alt="TypeScript" title="TypeScript">
+  <img src="https://skillicons.dev/icons?i=js" width="30" height="30" alt="JavaScript" title="JavaScript">
+  <img src="https://skillicons.dev/icons?i=nodejs" width="30" height="30" alt="Node.js" title="Node.js">
+  <img src="https://skillicons.dev/icons?i=react" width="30" height="30" alt="React &amp; React Native" title="React &amp; React Native">
+  <img src="https://skillicons.dev/icons?i=angular" width="30" height="30" alt="Angular &amp; AngularJS" title="Angular &amp; AngularJS">
+  <img src="https://skillicons.dev/icons?i=tailwind" width="30" height="30" alt="Tailwind CSS" title="Tailwind CSS">
+  <img src="https://skillicons.dev/icons?i=electron" width="30" height="30" alt="Electron" title="Electron">
+  <img src="https://skillicons.dev/icons?i=dart" width="30" height="30" alt="Dart" title="Dart">
+  <img src="https://skillicons.dev/icons?i=flutter" width="30" height="30" alt="Flutter" title="Flutter">
+  <img src="https://skillicons.dev/icons?i=postgres" width="30" height="30" alt="PostgreSQL" title="PostgreSQL">
+  <img src="https://skillicons.dev/icons?i=azure" width="30" height="30" alt="Azure" title="Azure">
+  <img src="https://skillicons.dev/icons?i=git" width="30" height="30" alt="Git" title="Git">
+  <img src="https://skillicons.dev/icons?i=figma" width="30" height="30" alt="Figma" title="Figma">
+  <img src="https://skillicons.dev/icons?i=photoshop" width="30" height="30" alt="Photoshop" title="Photoshop">
+</p>

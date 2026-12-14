@@ -1,8 +1,7 @@
 <img src="./42musume.jpg" width="17%" alt=""><img src="./walk.gif" width="83%" alt="A pixel cat bouncing a ball into rows of blue bricks">
 
-I'm **nayun**. I research discrete geometry and AI, check proofs in Lean 4, and build [native apps in Rust](https://github.com/NerimoZ/sketio-viewer).
-
-My [proposed proof of the Leroux–Rademacher conjecture](https://github.com/NerimoZ/generally-neighborly-embeddings) fits on two pages. I also proved [upper bounds for Borsuk’s problem](https://github.com/NerimoZ/borsuk-two-contacts) in dimensions 5 through 8.
+I'm **nayun**, a researcher. I love math and enjoy studying machine learning.<br>
+I build Windows apps with Electron, Tauri, Flutter, and Rust.
 
 <p>
   <img src="https://skillicons.dev/icons?i=py" width="30" height="30" alt="Python" title="Python">

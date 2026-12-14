@@ -30,3 +30,25 @@ My [proposed proof of the Leroux–Rademacher conjecture](https://github.com/Ner
   <img src="https://skillicons.dev/icons?i=figma" width="30" height="30" alt="Figma" title="Figma">
   <img src="https://skillicons.dev/icons?i=photoshop" width="30" height="30" alt="Photoshop" title="Photoshop">
 </p>
+
+### Papers
+
+<table>
+<tr>
+<td align="center" width="33%" valign="top">
+<a href="https://github.com/NerimoZ/generally-neighborly-embeddings/blob/main/neighborly.pdf" title="Read the paper (PDF)"><img src="./papers/edges.svg" width="100%" alt="A pentagon and the same five vertices after lifting, with all ten pairs joined"></a><br>
+<strong>Every pair an edge?</strong><br>
+<a href="https://github.com/NerimoZ/generally-neighborly-embeddings">GitHub</a>&emsp;<a href="https://doi.org/10.5281/zenodo.25151625">Zenodo</a>
+</td>
+<td align="center" width="33%" valign="top">
+<a href="https://github.com/NerimoZ/borsuk-two-contacts/blob/main/two-contacts.pdf" title="Read the paper (PDF)"><img src="./papers/bounds.svg" width="100%" alt="Upper bounds of 11, 19, 35 and 47 parts"></a><br>
+<strong>Borsuk in 5D–8D</strong><br>
+<a href="https://github.com/NerimoZ/borsuk-two-contacts">GitHub</a>&emsp;<a href="https://doi.org/10.5281/zenodo.25151627">Zenodo</a>
+</td>
+<td align="center" width="33%" valign="top">
+<a href="https://github.com/NerimoZ/borsuk-r8-certificates/blob/main/borsuk-r8.pdf" title="Read the paper (PDF)"><img src="./papers/simplex.svg" width="100%" alt="Nine vertices of a regular 8-simplex, all pairwise adjacent"></a><br>
+<strong>Two-distance sets in ℝ⁸</strong><br>
+<a href="https://github.com/NerimoZ/borsuk-r8-certificates">GitHub</a>&emsp;<a href="https://doi.org/10.5281/zenodo.25093794">Zenodo</a>
+</td>
+</tr>
+</table>

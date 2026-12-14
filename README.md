@@ -36,7 +36,7 @@ I build Windows apps with Electron, Tauri, Flutter, Rust, and more.
 <tr>
 <td align="center" width="33%" valign="top">
 <a href="https://github.com/NerimoZ/generally-neighborly-embeddings/blob/main/neighborly.pdf" title="Read the paper (PDF)"><img src="./papers/edges.svg" width="100%" alt="A pentagon and the same five vertices after lifting, with all ten pairs joined"></a><br>
-<strong>Proof of the<br>Leroux–Rademacher conjecture</strong><br>
+<strong>Leroux–Rademacher conjecture (proof)</strong><br>
 <a href="https://github.com/NerimoZ/generally-neighborly-embeddings">GitHub</a>&emsp;<a href="https://doi.org/10.5281/zenodo.25151625">Zenodo</a>
 </td>
 <td align="center" width="33%" valign="top">
@@ -53,7 +53,7 @@ I build Windows apps with Electron, Tauri, Flutter, Rust, and more.
 <tr>
 <td align="center" width="33%" valign="top">
 <a href="https://github.com/NerimoZ/warmuth-pentagon-conjecture/blob/main/paper/PentagonCode.pdf" title="A disproof of the Pálvölgyi–Tardos conjecture on powers of Warmuth’s pentagon (PDF)"><img src="./papers/warmuth.svg" width="100%" alt="Three copies of Warmuth’s pentagon with binary labels"></a><br>
-<strong>Disproof of the<br>Pálvölgyi–Tardos conjecture</strong><br>
+<strong>Pálvölgyi–Tardos conjecture (disproof)</strong><br>
 <a href="https://github.com/NerimoZ/warmuth-pentagon-conjecture">GitHub</a>&emsp;<a href="https://doi.org/10.5281/zenodo.25175825">Zenodo</a>
 </td>
 <td colspan="2" align="center" valign="middle">soon :)</td>

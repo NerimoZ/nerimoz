@@ -58,7 +58,7 @@ My [proposed proof of the Leroux–Rademacher conjecture](https://github.com/Ner
 <table>
 <tr>
 <td align="center" width="33%">
-<a href="https://github.com/NerimoZ/sketio-viewer"><picture><source media="(max-width: 650px)" srcset="./software/sketio-reader-small.svg"><img src="./software/sketio-reader.svg" width="100%" alt="Sketio Viewer’s squirrel holding a document"></picture></a>
+<a href="https://github.com/NerimoZ/sketio-viewer"><picture><source media="(max-width: 650px)" srcset="./software/sketio-mark-small.svg"><img src="./software/sketio-mark.svg" width="100%" alt="Sketio Viewer’s squirrel holding a document"></picture></a>
 </td>
 <td width="67%">
 <strong>Sketio Viewer</strong><br>

@@ -1,7 +1,7 @@
 <img src="./42musume.jpg" width="17%" alt=""><img src="./walk.gif" width="83%" alt="A pixel cat bouncing a ball into rows of blue bricks">
 
 I'm **nayun**, a researcher. I love math and enjoy studying machine learning.<br>
-I build Windows apps with Electron, Tauri, Flutter, and Rust.
+I build Windows apps with Electron, Tauri, Flutter, Rust, and more.
 
 <p>
   <img src="https://skillicons.dev/icons?i=py" width="30" height="30" alt="Python" title="Python">

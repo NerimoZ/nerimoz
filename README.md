@@ -59,8 +59,7 @@ I build Windows apps with Electron, Tauri, Flutter, Rust, and more.
 <td align="center" width="33%" valign="top">
 <a href="https://github.com/NerimoZ/cut-metric-ellipsoids/blob/main/paper.pdf" title="Exact Ellipsoid Bounds for Metric and Cut Polytopes: Resolving Questions of Gartsman and Linial (PDF)"><img src="./papers/cut-matrix.svg" width="100%" alt="A balanced cut on five vertices and its distance matrix, with a 1 for each pair on opposite sides"></a><br>
 <strong>Gartsman–Linial ellipsoid questions</strong><br>
-<a href="https://github.com/NerimoZ/cut-metric-ellipsoids">GitHub</a>&emsp;<a href="https://doi.org/10.5281/zenodo.25226663">Zenodo</a><br>
-<a href="https://doi.org/10.5281/zenodo.24856095" title="Erald Cala previously proved the signed Max-Cut bound, its equality cases, the inradius and the classification of the closest facets.">Cala’s earlier Max-Cut proof</a>
+<a href="https://github.com/NerimoZ/cut-metric-ellipsoids">GitHub</a>&emsp;<a href="https://doi.org/10.5281/zenodo.25226663">Zenodo</a>
 </td>
 <td align="center" width="33%" valign="middle">soon :)</td>
 </tr>

@@ -57,7 +57,7 @@ I build Windows apps with Electron, Tauri, Flutter, Rust, and more.
 <a href="https://github.com/NerimoZ/warmuth-pentagon-conjecture">GitHub</a>&emsp;<a href="https://doi.org/10.5281/zenodo.25175825">Zenodo</a>
 </td>
 <td align="center" width="33%" valign="top">
-<a href="https://github.com/NerimoZ/cut-metric-ellipsoids/blob/main/paper.pdf" title="Sharp Ellipsoid Bounds for Cuts and Bounded Metrics (PDF)"><img src="./papers/cuts.svg" width="100%" alt="A balanced cut on five vertices, with all six edges between the two parts highlighted"></a><br>
+<a href="https://github.com/NerimoZ/cut-metric-ellipsoids/blob/main/paper.pdf" title="Sharp Ellipsoid Bounds for Cuts and Bounded Metrics (PDF)"><img src="./papers/cut-matrix.svg" width="100%" alt="A balanced cut on five vertices and its distance matrix, with a 1 for each pair on opposite sides"></a><br>
 <strong>Deza–Laurent–Poljak conjec&shy;tures (pro&shy;posed proofs)</strong><br>
 <a href="https://github.com/NerimoZ/cut-metric-ellipsoids">GitHub</a>&emsp;<a href="https://github.com/NerimoZ/cut-metric-ellipsoids/blob/main/paper.pdf">PDF</a>
 </td>
